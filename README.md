@@ -118,6 +118,7 @@ A curated list of public [Model Context Protocol](https://modelcontextprotocol.i
 | [Google Docs](https://docs.google.com)         | Create and collaborate on documents with Google Docs real-time editing                        | `https://docs.google.com/api/mcp/mcp`         |
 | [Google Sheets](https://sheets.google.com)     | Spreadsheet application for data analysis and collaborative number crunching                  | `https://sheets.google.com/api/mcp/mcp`       |
 | [HubSpot](https://app.hubspot.com)             | Inbound marketing, sales, and CRM platform for growing businesses                             | `https://app.hubspot.com/mcp/v1/http`         |
+| [ilolink](https://ilolink.com) | Publish docs to shareable links with read analytics, and share a team registry of agent skills. | `https://mcp.ilolink.com/mcp` |
 | [Kiwi.com](https://kiwi.com)                   | Search and book flights directly from your AI assistant using Kiwi.com's flight search engine | `https://mcp.kiwi.com`                        |
 | [Linear](https://linear.app)                   | Project management and issue tracking for software teams                                      | `wss://linear-mcp.mcp.io`                     |
 | [Monday.com](https://api.monday.com)           | Work operating system for managing projects, workflows, and team collaboration                | `https://api.monday.com/mcp/sse`              |

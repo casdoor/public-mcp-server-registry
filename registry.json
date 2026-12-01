@@ -224,6 +224,14 @@
     "endpoint": "https://mcp.kiwi.com"
   },
   {
+    "id": "ilolink-mcp",
+    "name": "ilolink MCP Server",
+    "description": "Publish docs to shareable links with read analytics, and share a team registry of agent skills.",
+    "category": "productivity",
+    "website": "https://ilolink.com",
+    "endpoint": "https://mcp.ilolink.com/mcp"
+  },
+  {
     "id": "linear-mcp",
     "name": "Linear MCP Server",
     "description": "Project management and issue tracking for software teams",
