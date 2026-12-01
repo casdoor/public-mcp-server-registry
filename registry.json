@@ -64,6 +64,14 @@
     "endpoint": "https://observability.mcp.cloudflare.com/sse"
   },
   {
+    "id": "kite-mcp",
+    "name": "Kite MCP Server",
+    "description": "Agent-first design tool where AI agents and teams edit the same canvas: frames, text, components and auto layout",
+    "category": "productivity",
+    "website": "https://kite.new",
+    "endpoint": "https://kite.new/api/mcp"
+  },
+  {
     "id": "palisade-dmarc-agent",
     "name": "Palisade DMARC Agent",
     "description": "AI-powered management for DMARC, SPF, DKIM, BIMI, MTA-STS, DNS, and email authentication",
