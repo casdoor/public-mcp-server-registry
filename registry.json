@@ -272,6 +272,14 @@
     "endpoint": "https://api.teams.microsoft.com/mcp/mcp"
   },
   {
+    "id": "mimikflow-mcp",
+    "name": "MimikFlow MCP Server",
+    "description": "AI SDR to work hot sales leads: buying signals, LinkedIn, email, WhatsApp, booked meetings",
+    "category": "productivity",
+    "website": "https://mimikflow.com/features/mcp",
+    "endpoint": "https://mimikflow.com/api/mcp"
+  },
+  {
     "id": "mixpanel-mcp",
     "name": "Mixpanel MCP Server",
     "description": "Product analytics platform for tracking user interactions and behavior",
