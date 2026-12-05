@@ -64,6 +64,7 @@ A curated list of public [Model Context Protocol](https://modelcontextprotocol.i
 | [Meta Ads](https://pipeboard.co)     | Manage and analyze Meta (Facebook) Ads campaigns through MCP                                                                                                                     | `https://mcp.pipeboard.co/meta-ads-mcp` |
 | [Mixpanel](https://mcp.mixpanel.com) | Product analytics platform for tracking user interactions and behavior                                                                                                           | `https://mcp.mixpanel.com/mcp`          |
 | [SEOLinkMap](https://seolinkmap.com) | Statistical SEO analysis via MCP - built on open source seolinkmap/waasup framework                                                                                              | `https://seolinkmap.com/mcp`            |
+| [Sprites](https://www.sprites.ai)    | AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO                                                                                  | `https://mcp.sprites.ai/mcp`            |
 | [Xquik](https://xquik.com)           | X/Twitter data, automation, and workflow tools through MCP                                                                                                                       | `https://xquik.com/mcp`                 |
 
 ## Database

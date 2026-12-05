@@ -464,6 +464,14 @@
     "endpoint": "https://api.spotify.com/mcp/sse"
   },
   {
+    "id": "sprites-ads-mcp",
+    "name": "Sprites Ads MCP Server",
+    "description": "AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO; changes are proposed as approval cards",
+    "category": "data-analysis",
+    "website": "https://www.sprites.ai",
+    "endpoint": "https://mcp.sprites.ai/mcp"
+  },
+  {
     "id": "square-mcp",
     "name": "Square MCP Server",
     "description": "Payment processing and point-of-sale solutions for businesses",
