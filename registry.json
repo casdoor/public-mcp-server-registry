@@ -392,6 +392,14 @@
     "endpoint": "https://api.retool.com/mcp/sse"
   },
   {
+    "id": "revenue-scout-mcp",
+    "name": "Revenue Scout MCP Server",
+    "description": "Review sales leads from public social conversations and inspect the original source posts in Revenue Scout. Sign-in uses OAuth.",
+    "category": "productivity",
+    "website": "https://revenuescout.ai/product/agents",
+    "endpoint": "https://revenuescout.ai/api/mcp"
+  },
+  {
     "id": "salesforce-mcp",
     "name": "Salesforce MCP Server",
     "description": "Customer relationship management platform for sales, service, and marketing",
