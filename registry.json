@@ -218,7 +218,7 @@
   {
     "id": "improvado-mcp",
     "name": "Improvado MCP Server",
-    "description": "Query connected marketing data from an Improvado workspace. OAuth sign-in required.",
+    "description": "Query connected advertising and analytics data from an Improvado workspace. Requires an Improvado account and OAuth sign-in.",
     "category": "data-analysis",
     "website": "https://improvado.io/docs-section-topic/improvado-mcp",
     "endpoint": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/"
