@@ -360,6 +360,14 @@
     "endpoint": "https://api.paypal.com/mcp/v1/sse"
   },
   {
+    "id": "peeve-mcp",
+    "name": "Peeve MCP Server",
+    "description": "Peeve is an AI customer support agent that replaces your help desk, or syncs with Zendesk, Freshdesk or Intercom for teams that keep theirs. Work in Peeve from your assistant over its hosted MCP server with OAuth sign-in.",
+    "category": "communication",
+    "website": "https://docs.peeve.ai/mcp/overview",
+    "endpoint": "https://mcp.peeve.ai/mcp"
+  },
+  {
     "id": "perplexity-mcp",
     "name": "Perplexity MCP Server",
     "description": "AI-powered search engine with real-time web information retrieval",
