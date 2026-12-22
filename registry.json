@@ -448,6 +448,14 @@
     "endpoint": "https://seolinkmap.com/mcp"
   },
   {
+    "id": "seonix-mcp",
+    "name": "Seonix MCP Server",
+    "description": "SEO for your own site: audit and fix plan, Search Console data, keyword research, content plan and article publishing; OAuth sign-in",
+    "category": "data-analysis",
+    "website": "https://seonix.ai/mcp",
+    "endpoint": "https://api.seonix.ai/mcp"
+  },
+  {
     "id": "shopify-mcp",
     "name": "Shopify MCP Server",
     "description": "E-commerce platform for creating and managing online stores and retail operations",
