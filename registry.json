@@ -208,6 +208,14 @@
     "endpoint": "https://sheets.google.com/api/mcp/mcp"
   },
   {
+    "id": "edge-signals-mcp",
+    "name": "Edge Signals MCP Server",
+    "description": "Live EVM gas, token risk and graded token verdicts, wallet balances, prices and market signals; pay per call with x402 USDC on Base",
+    "category": "payments",
+    "website": "https://signals.edge.report",
+    "endpoint": "https://signals.edge.report/mcp"
+  },
+  {
     "id": "gusto-mcp",
     "name": "Gusto MCP Server",
     "description": "Payroll, benefits, and HR management platform for small to medium businesses",
@@ -358,6 +366,14 @@
     "category": "development",
     "website": "https://mcp.openzeppelin.com",
     "endpoint": "https://mcp.openzeppelin.com/contracts/solidity/mcp"
+  },
+  {
+    "id": "pathmint-mcp",
+    "name": "Pathmint MCP Server",
+    "description": "Checks an x402 seller before an agent pays: live or dead ping, listing check, seller payment history and seller-vet bundle; pay per call with x402 USDC on Base",
+    "category": "payments",
+    "website": "https://pathmint.edge.report",
+    "endpoint": "https://pathmint.edge.report/mcp"
   },
   {
     "id": "paypal-mcp",

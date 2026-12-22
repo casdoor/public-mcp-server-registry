@@ -99,8 +99,10 @@ A curated list of public [Model Context Protocol](https://modelcontextprotocol.i
 
 | Name                                          | Description                                                                       | Endpoint                               |
 |-----------------------------------------------|-----------------------------------------------------------------------------------|----------------------------------------|
+| [Edge Signals](https://signals.edge.report)   | Live EVM gas, token risk and graded token verdicts, wallet balances, prices and market signals; pay per call with x402 USDC on Base | `https://signals.edge.report/mcp`    |
 | [Gusto](https://api.gusto.com)                | Payroll, benefits, and HR management platform for small to medium businesses      | `https://api.gusto.com/mcp/sse`        |
 | [Mercado Libre](https://api.mercadolibre.com) | Latin America's largest e-commerce and payments ecosystem                         | `https://api.mercadolibre.com/mcp/sse` |
+| [Pathmint](https://pathmint.edge.report)      | Checks an x402 seller before an agent pays: live or dead ping, listing check, seller payment history and seller-vet bundle; pay per call with x402 USDC on Base | `https://pathmint.edge.report/mcp`   |
 | [PayPal](https://api.paypal.com)              | Online payment system for secure money transfers and e-commerce transactions      | `https://api.paypal.com/mcp/v1/sse`    |
 | [QuickBooks](https://api.quickbooks.com)      | Accounting software for small business financial management and bookkeeping       | `https://api.quickbooks.com/mcp/sse`   |
 | [Shopify](https://mcp.shopify.com)            | E-commerce platform for creating and managing online stores and retail operations | `https://mcp.shopify.com/mcp`          |
