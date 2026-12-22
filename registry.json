@@ -32,6 +32,14 @@
     "endpoint": "https://mcp.audioscrape.com"
   },
   {
+    "id": "b2b-influencers-mcp",
+    "name": "B2B Influencers MCP Server",
+    "description": "Read-only search for B2B creators, newsletters and podcasts by topic and past sponsor. No API key required.",
+    "category": "data-analysis",
+    "website": "https://b2binfluencer.marketing/for-agents/",
+    "endpoint": "https://b2binfluencer.marketing/mcp"
+  },
+  {
     "id": "canva-mcp",
     "name": "Canva MCP Server",
     "description": "Design platform for creating graphics, presentations, social media content and more",
