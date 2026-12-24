@@ -224,6 +224,14 @@
     "endpoint": "https://app.hubspot.com/mcp/v1/http"
   },
   {
+    "id": "improvado-mcp",
+    "name": "Improvado MCP Server",
+    "description": "Query connected advertising and analytics data from an Improvado workspace. Requires an Improvado account and OAuth sign-in.",
+    "category": "data-analysis",
+    "website": "https://improvado.io/docs-section-topic/improvado-mcp",
+    "endpoint": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/"
+  },
+  {
     "id": "javadocs-mcp",
     "name": "Javadocs.dev",
     "description": "Browse and search Java, Kotlin, and Scala library documentation from Maven Central",
