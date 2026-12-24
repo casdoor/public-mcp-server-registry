@@ -128,6 +128,14 @@
     "endpoint": "https://dchub.cloud/mcp"
   },
   {
+    "id": "leadsets-mcp",
+    "name": "Leadsets MCP Server",
+    "description": "B2B people and company search, enrichment, email verification and company website scraping for AI agents",
+    "category": "data-analysis",
+    "website": "https://www.leadsets.ai",
+    "endpoint": "https://mcp.leadsets.ai"
+  },
+  {
     "id": "discord-mcp",
     "name": "Discord MCP Server",
     "description": "Community chat platform with voice, video, and text communication for gaming and teams",
