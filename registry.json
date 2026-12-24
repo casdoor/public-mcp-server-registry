@@ -40,6 +40,14 @@
     "endpoint": "https://b2binfluencer.marketing/mcp"
   },
   {
+    "id": "bitpont-mcp",
+    "name": "Bitpont MCP Server",
+    "description": "Compare lending yields after costs and review swap and bridge quotes before preparing a transaction. Submission requires a signed transaction.",
+    "category": "data-analysis",
+    "website": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+    "endpoint": "https://www.bitpont.com/api/v1/mcp"
+  },
+  {
     "id": "canva-mcp",
     "name": "Canva MCP Server",
     "description": "Design platform for creating graphics, presentations, social media content and more",
