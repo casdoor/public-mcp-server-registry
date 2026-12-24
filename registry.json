@@ -42,7 +42,7 @@
   {
     "id": "bitpont-mcp",
     "name": "Bitpont MCP Server",
-    "description": "Compare DeFi lending markets, model yield after costs and inspect swap and bridge quotes. Also supports transaction preparation and signed submission.",
+    "description": "Compare lending yields after costs and review swap and bridge quotes before preparing a transaction. Submission requires a signed transaction.",
     "category": "data-analysis",
     "website": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
     "endpoint": "https://www.bitpont.com/api/v1/mcp"
