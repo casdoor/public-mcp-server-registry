@@ -576,6 +576,14 @@
     "endpoint": "https://api.wix.com/mcp/sse"
   },
   {
+    "id": "wtn-preflight-mcp",
+    "name": "WTN Preflight MCP Server",
+    "description": "Compare bundled offers, check fees and calculate net savings for AI agents. Free, no API key or payments.",
+    "category": "data-analysis",
+    "website": "https://wtn.global",
+    "endpoint": "https://wtn.global/mcp"
+  },
+  {
     "id": "xquik-mcp",
     "name": "Xquik MCP Server",
     "description": "X/Twitter data, automation, and workflow tools through MCP",
