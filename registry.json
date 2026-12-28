@@ -1,5 +1,13 @@
 [
   {
+    "id": "agent-parts-mcp",
+    "name": "Agent Parts",
+    "description": "Find AI developer tools by task, check MCP authentication and read-only options, and look up setup docs. No API key required.",
+    "category": "development",
+    "website": "https://agentparts.dev/data/mcp/",
+    "endpoint": "https://agentparts.dev/api/mcp"
+  },
+  {
     "id": "apify-mcp",
     "name": "Apify MCP Server",
     "description": "Web scraping and automation platform for extracting data from websites",
