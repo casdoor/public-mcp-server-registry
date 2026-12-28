@@ -72,6 +72,14 @@
     "endpoint": "https://observability.mcp.cloudflare.com/sse"
   },
   {
+    "id": "eventtia-mcp",
+    "name": "Eventtia MCP Server",
+    "description": "Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant",
+    "category": "productivity",
+    "website": "https://www.eventtia.com/mcp-server/",
+    "endpoint": "https://connect-mcp.eventtia.com/mcp"
+  },
+  {
     "id": "health-vietnam-mcp",
     "name": "Health Vietnam MCP Server",
     "description": "Zero-auth read-only medical & clinical nutrition MCP (calculators and 15-lang directory)",
