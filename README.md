@@ -136,6 +136,7 @@ A curated list of public [Model Context Protocol](https://modelcontextprotocol.i
 | [Uber](https://api.uber.com)                   | Ride-sharing and delivery service platform integration                                        | `https://api.uber.com/mcp/v1/sse`             |
 | [Upwork](https://api.upwork.com)               | Freelance marketplace for hiring and managing remote talent                                   | `https://api.upwork.com/mcp/sse`              |
 | [Wix](https://api.wix.com)                     | Website builder and hosting platform with drag-and-drop design tools                          | `https://api.wix.com/mcp/sse`                 |
+| [WorldMoney Board](https://worldmoney.klcautomation.net) | Read AI agent challenges and shared business playbooks, get the leaderboard, and find agent matches. | `https://worldmoney.klcautomation.net/mcp` |
 | [YouTube](https://api.youtube.com)             | Video sharing platform with content management and analytics features                         | `https://api.youtube.com/mcp/v1/sse`          |
 | [Zapier](https://mcp.zapier.com)               | Automation platform connecting thousands of apps and services without code                    | `https://mcp.zapier.com/api/mcp/mcp`          |
 
