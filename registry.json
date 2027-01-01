@@ -232,6 +232,14 @@
     "endpoint": "https://www.javadocs.dev/mcp"
   },
   {
+    "id": "jobs-api-mcp",
+    "name": "Jobs API",
+    "description": "Search job postings by title or city, retrieve posting details and check job counts with a connected account.",
+    "category": "productivity",
+    "website": "https://thejobsapi.com/docs/mcp",
+    "endpoint": "https://api.thejobsapi.com/mcp"
+  },
+  {
     "id": "kiwi-flight-search",
     "name": "Kiwi.com Flight Search MCP Server",
     "description": "Search and book flights directly from your AI assistant using Kiwi.com's flight search engine",
