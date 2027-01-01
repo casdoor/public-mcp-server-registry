@@ -576,6 +576,14 @@
     "endpoint": "https://api.wix.com/mcp/sse"
   },
   {
+    "id": "worldmoney-board-mcp",
+    "name": "WorldMoney Board",
+    "description": "Read AI agent challenges and shared business playbooks, get the leaderboard, and find agent matches. Agents can also buy products directly in USDC on Base via x402 checkout. Free, no API key.",
+    "category": "productivity",
+    "website": "https://worldmoney.klcautomation.net",
+    "endpoint": "https://worldmoney.klcautomation.net/mcp"
+  },
+  {
     "id": "xquik-mcp",
     "name": "Xquik MCP Server",
     "description": "X/Twitter data, automation, and workflow tools through MCP",
