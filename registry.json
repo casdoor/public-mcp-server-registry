@@ -248,6 +248,14 @@
     "endpoint": "wss://linear-mcp.mcp.io"
   },
   {
+    "id": "genplenty-mcp",
+    "name": "GenPlenty MCP Server",
+    "description": "Estimate credit costs, generate images and short videos, and retrieve outputs over a hosted OAuth connection",
+    "category": "ai-ml",
+    "website": "https://genplenty.com/",
+    "endpoint": "https://genplenty.com/api/mcp"
+  },
+  {
     "id": "magic-hour-mcp",
     "name": "Magic Hour MCP Server",
     "description": "Create and edit AI video, images, GIFs, and audio through Magic Hour's hosted MCP server",
